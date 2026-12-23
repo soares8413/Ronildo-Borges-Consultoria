@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ronildo Borges Consultoria | Agronomia e Regularização Ambiental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">RONILDO BORGES<span>CONSULTORIA</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#atuacao">Atuação</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#beneficios">Diferenciais</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato" class="btn-nav">Contato</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-texto">
+        <span class="badge">Agronomia e Regularização Ambiental</span>
+        <h1>Consultoria especializada em regularização ambiental e agronomia</h1>
+        <p>Oferecemos soluções integradas para regularização ambiental e consultoria agronômica, garantindo conformidade legal e sustentabilidade nas operações rurais.</p>
+        <div class="hero-botoes">
+          <a href="#contato" class="btn-primario">Entre em Contato</a>
+          <a href="#atuacao" class="btn-secundario">Conhecer Serviços</a>
+        </div>
+        <div class="hero-pilares">
+          <div>
+            <strong>Precisão Técnica</strong>
+            <span>Conformidade com INCRA, SIGEF e órgãos ambientais</span>
+          </div>
+          <div>
+            <strong>Segurança Documental</strong>
+            <span>Documentação completa e organizada para crédito e regularização</span>
+          </div>
+          <div>
+            <strong>Atendimento Direto</strong>
+            <span>Acompanhamento claro em cada etapa do processo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="card-etiqueta">Soluções Integradas no Campo</span>
+        <h3>Suporte técnico e administrativo completo para imóveis rurais</h3>
+        <p>Unimos engenharia, consultoria agronômica e preparação documental para destravar projetos, financiamentos e regularizações sem dor de cabeça.</p>
+        <ul class="lista-check">
+          <li>✓ Georreferenciamento (INCRA/SIGEF) e topografia</li>
+          <li>✓ Projetos para crédito rural e manejo agrícola</li>
+          <li>✓ CAR, licenciamento ambiental e outorga de água</li>
+          <li>✓ Preparação documental e apoio administrativo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Áreas de Atuação com Filtro -->
+  <section id="atuacao" class="secao">
+    <div class="container">
+      <div class="titulo-secao">
+        <h2>Áreas de Atuação</h2>
+        <p>Serviços técnicos especializados, regularização e suporte administrativo para propriedades e negócios rurais.</p>
+      </div>
+
+      <div class="filtros" id="filtrosAtuacao">
+        <button type="button" class="filtro-btn ativo" data-area="todos">Todos</button>
+        <button type="button" class="filtro-btn" data-area="topografia">Topografia</button>
+        <button type="button" class="filtro-btn" data-area="agronomia">Consultoria Agronômica</button>
+        <button type="button" class="filtro-btn" data-area="ambiental">Regularização Ambiental</button>
+        <button type="button" class="filtro-btn" data-area="administrativo">Apoio &amp; Documentação</button>
+      </div>
+
+      <div class="grid-3" id="listaServicos">
+        <article class="card servico-card" data-area="topografia">
+          <span class="tag-area">Topografia e Georreferenciamento</span>
+          <h3>Georreferenciamento e Levantamentos</h3>
+          <p>Levantamentos planialtimétricos, georreferenciamento de imóveis rurais (INCRA/SIGEF), desmembramento e retificação de áreas com precisão técnica.</p>
+        </article>
+
+        <article class="card servico-card" data-area="agronomia">
+          <span class="tag-area">Consultoria Agronômica e Agropecuária</span>
+          <h3>Assistência Técnica e Crédito Rural</h3>
+          <p>Assistência técnica rural, planejamento agrícola, manejo de culturas e elaboração de projetos para obtenção de crédito rural.</p>
+        </article>
+
+        <article class="card servico-card" data-area="ambiental">
+          <span class="tag-area">Regularização Ambiental</span>
+          <h3>CAR, Licenciamento e Outorga</h3>
+          <p>Cadastro Ambiental Rural (CAR), processos de licenciamento ambiental e solicitação de outorga de uso da água junto aos órgãos competentes.</p>
+        </article>
+
+        <article class="card servico-card" data-area="administrativo">
+          <span class="tag-area">Documentação</span>
+          <h3>Preparação e Conferência de Dossiês</h3>
+          <p>Montagem, revisão e padronização completa de documentos exigidos para cadastros rurais, cartórios, bancos e órgãos públicos.</p>
+        </article>
+
+        <article class="card servico-card" data-area="administrativo">
+          <span class="tag-area">Apoio Administrativo</span>
+          <h3>Gestão de Rotinas e Pendências</h3>
+          <p>Acompanhamento de prazos, protocolos, organização cadastral e suporte administrativo especializado para produtores e empresas.</p>
+        </article>
+
+        <article class="card servico-card" data-area="topografia">
+          <span class="tag-area">Regularização Fundiária</span>
+          <h3>Desmembramento e Retificação de Áreas</h3>
+          <p>Elaboração de plantas, memoriais descritivos e documentação técnica para unificação, divisão e atualização de matrícula rural.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona -->
+  <section id="como-funciona" class="secao fundo-suave">
+    <div class="container">
+      <div class="titulo-secao">
+        <h2>Como Funciona a Consultoria</h2>
+        <p>Um fluxo organizado para cuidar da parte técnica, ambiental e documental sem burocracia.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card passo-card">
+          <span class="passo-num">01</span>
+          <h3>Diagnóstico da Propriedade</h3>
+          <p>Analisamos a situação documental, fundiária, ambiental ou produtiva do imóvel para definir exatamente o que precisa ser feito.</p>
+        </div>
+
+        <div class="card passo-card">
+          <span class="passo-num">02</span>
+          <h3>Execução Técnica e Documental</h3>
+          <p>Realizamos os levantamentos em campo, elaboramos os projetos técnicos e preparamos toda a documentação necessária.</p>
+        </div>
+
+        <div class="card passo-card">
+          <span class="passo-num">03</span>
+          <h3>Protocolo e Acompanhamento</h3>
+          <p>Acompanhamos as etapas nos sistemas e órgãos responsáveis até a regularização ou aprovação do seu projeto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios / Diferenciais -->
+  <section id="beneficios" class="secao">
+    <div class="container">
+      <div class="titulo-secao">
+        <h2>Por que contar com a Ronildo Borges Consultoria?</h2>
+        <p>Visão completa que une técnica de campo e organização administrativa em um só lugar.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card-horizontal">
+          <h3>Tudo integrado em um único escritório</h3>
+          <p>Topografia, agronomia, meio ambiente e preparo documental alinhados para evitar falhas entre etapas.</p>
+        </div>
+        <div class="card-horizontal">
+          <h3>Mais agilidade para crédito e regularização</h3>
+          <p>Documentação conferida e projetos bem estruturados reduzem exigências e atrasos em bancos e órgãos públicos.</p>
+        </div>
+        <div class="card-horizontal">
+          <h3>Linguagem clara e atendimento próximo</h3>
+          <p>Traduzimos as exigências técnicas e legais de forma objetiva para você saber sempre em que pé está cada processo.</p>
+        </div>
+        <div class="card-horizontal">
+          <h3>Rigor técnico e cumprimento de prazos</h3>
+          <p>Planejamento desde o levantamento inicial até a entrega final dos memoriais, projetos e protocolos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato / Solicitação via WhatsApp -->
+  <section id="contato" class="secao fundo-suave">
+    <div class="container contato-grid">
+      <div class="contato-info">
+        <span class="badge">Atendimento Direto</span>
+        <h2>Precisa de suporte técnico, ambiental ou documental?</h2>
+        <p>Selecione a área desejada no formulário ao lado e inicie seu atendimento diretamente com a equipe da Ronildo Borges Consultoria pelo WhatsApp.</p>
+        <div class="info-box">
+          <p><strong>Escritório:</strong> Ronildo Borges Consultoria</p>
+          <p><strong>Frentes:</strong> Topografia &amp; Georreferenciamento, Consultoria Agronômica, Regularização Ambiental e Apoio Administrativo</p>
+          <p><strong>Atendimento:</strong> Triagem rápida via WhatsApp e acompanhamento presencial ou remoto</p>
+        </div>
+      </div>
+
+      <form id="formConsultoria" class="form-card">
+        <h3>Solicitar Atendimento</h3>
+        <label for="nomeContato">Seu nome</label>
+       <input type="text" id="nomeContato" placeholder="Digite seu nome" required>
+
+        <label for="tipoServico">Área de interesse</label>
+        <select id="tipoServico">
+          <option value="Topografia e Georreferenciamento (INCRA/SIGEF)">Topografia e Georreferenciamento (INCRA/SIGEF)</option>
+          <option value="Consultoria Agronômica / Crédito Rural">Consultoria Agronômica / Crédito Rural</option>
+          <option value="Regularização Ambiental (CAR, Licenciamento, Outorga)">Regularização Ambiental (CAR, Licenciamento, Outorga)</option>
+          <option value="Preparação de Documentos e Apoio Administrativo">Preparação de Documentos e Apoio Administrativo</option>
+          <option value="Avaliação Geral / Outra Demanda">Avaliação Geral / Outra Demanda</option>
+        </select>
+
+        <label for="mensagemDemanda">Resumo breve da sua necessidade</label>
+        <textarea id="mensagemDemanda" rows="3" placeholder="Descreva brevemente sua necessidade"></textarea>
+
+        <button type="submit" class="btn-primario btn-full">Enviar Solicitação</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="secao">
+    <div class="container">
+      <div class="titulo-secao">
+        <h2>Perguntas Frequentes</h2>
+      </div>
+
+      <div class="faq-lista">
+        <div class="faq-item">
+          <button type="button" class="faq-pergunta">
+            <span>Quais documentos preciso ter em mãos para iniciar um georreferenciamento ou CAR?</span>
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-resposta">
+            <p>Geralmente iniciamos com a matrícula atualizada do imóvel, documentos pessoais do proprietário e eventuais mapas ou cadastros anteriores. Fazemos a triagem completa no primeiro atendimento.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-pergunta">
+            <span>Vocês elaboram projetos completos para financiamento e crédito rural?</span>
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-resposta">
+            <p>Sim. Atuamos desde o planejamento técnico e agronômico até a organização documental exigida pelas instituições financeiras.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-pergunta">
+            <span>Posso contratar apenas a regularização ambiental ou apoio documental?</span>
+            <span class="faq-icone">+</span>
+          </button>
+          <div class="faq-resposta">
+            <p>Sim. Você pode solicitar um serviço específico — como CAR, outorga, licenciamento ou organização de dossiês — ou contar com atendimento integrado para várias frentes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Ronildo Borges Consultoria. Todos os direitos reservados.</p>
+      <p class="footer-sub">Topografia, Consultoria Agronômica, Regularização Ambiental e Apoio Administrativo.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
